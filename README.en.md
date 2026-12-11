@@ -69,4 +69,4 @@ Privacy policy: <https://fyworld.github.io/sleepsound/privacy.html>
 
 ## Contact
 
-Email: <smwuhua@163.com> · Website: <https://trysleepsound.com>
+Email: <smwuhua@gmail.com> · Website: <https://trysleepsound.com>
