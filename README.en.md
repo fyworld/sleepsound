@@ -39,7 +39,7 @@ A native Android ambience app: **220 recordings across 15 sound families**, all 
 - **Scenes**: six built-in scenes plus custom ones (mix, order, duration, crossfade), with random mixes generated to a chosen length
 - **Timer and fade**: sleep timer with fade-out and gentle fade-in, so playback stops naturally
 - **Background playback**: notification and lock-screen controls, keeps playing with the screen off
-- **18 interface languages**, including Arabic and Hebrew with RTL layout
+- **20 language options** (Simplified and Traditional Chinese included) — 19 distinct languages, with Arabic using right-to-left layout
 - **Fully offline**: no network needed for playback — underground, in flight, during an outage
 
 ## Pricing
