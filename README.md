@@ -22,6 +22,14 @@ Android 原生的环境音与声景应用。**220 条音源、15 个声景域、
 
 > APK 约 320 MB，因为 220 条音源是原始码率打进包里的（AAC 96 kbps 立体声 44.1 kHz），没有为了体积降质。建议 Wi-Fi 下载。
 
+## 海外
+
+| 渠道 | 链接 | 说明 |
+|---|---|---|
+| **Google Play** | [SleepSound: White Noise & Rain](https://play.google.com/store/apps/details?id=com.dong.sleepsound) | 海外用户推荐，自动更新 |
+| **英文站** | [trysleepsound.com](https://trysleepsound.com) | 220 条录音清单、15 个声景域、5 篇指南 |
+| **下载导航页** | [fyworld.github.io/sleepsound/download](https://fyworld.github.io/sleepsound/download/) | 中英双语，两个渠道集中在一页 |
+
 ## 截图
 
 <table>
