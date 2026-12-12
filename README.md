@@ -17,7 +17,7 @@ Android 原生的环境音与声景应用。**220 条音源、15 个声景域、
 | 通道 | 链接 | 说明 |
 |---|---|---|
 | **官方 CDN**（推荐） | [SleepSound-latest.apk](https://dl.trysleepsound.com/SleepSound-latest.apk) | Cloudflare 加速，固定地址、自动指向最新版，支持断点续传 |
-| 加速镜像 | [gh-proxy](https://gh-proxy.com/https://github.com/fyworld/sleepsound/releases/download/v0.23.5/SleepSound-v0.23.5-paid.apk) | 第三方公益节点，CDN 不可用时备用 |
+| 加速镜像 | [gh-proxy](https://gh-proxy.com/https://github.com/fyworld/sleepsound/releases/latest/download/SleepSound-latest.apk) | 第三方公益节点，CDN 不可用时备用 |
 | GitHub | [releases/latest](https://github.com/fyworld/sleepsound/releases/latest) | 官方地址，国内速度看线路 |
 | 官网 | [sleepsound.cn](https://sleepsound.cn) | 网页版下载入口 |
 
