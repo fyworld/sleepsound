@@ -1,7 +1,5 @@
 # 眠音 SleepSound · 环境音助眠 App
 
-**中文** · [English](README.en.md)
-
 Android 原生的环境音与声景应用。**220 条音源、15 个声景域、18 种界面语言**，全部打包在 APK 内，飞行模式下也能播放。
 
 本仓库**只发布 APK 与介绍，不包含源码**。
@@ -16,24 +14,13 @@ Android 原生的环境音与声景应用。**220 条音源、15 个声景域、
 
 | 通道 | 链接 | 说明 |
 |---|---|---|
-| **国内 CDN**（推荐） | [下载 SleepSound（最新版）](https://dl.trysleepsound.com/SleepSound-latest.apk) | 直连 CDN，通常 1–2 分钟 |
-| 加速镜像 | [gh-proxy](https://gh-proxy.com/https://github.com/fyworld/sleepsound/releases/download/v0.23.4/SleepSound-v0.23.4-paid.apk) | 第三方公益节点，CDN 不可用时备用 |
+| **国内加速**（推荐） | [下载 SleepSound-v0.23.5-paid.apk](https://gh-proxy.com/https://github.com/fyworld/sleepsound/releases/download/v0.23.5/SleepSound-v0.23.5-paid.apk) | 第三方加速节点，支持断点续传 |
 | GitHub | [releases/latest](https://github.com/fyworld/sleepsound/releases/latest) | 官方地址，国内速度看线路 |
 | 官网 | [sleepsound.cn](https://sleepsound.cn) | 自家服务器，约 300 KB/s |
 
-> 主通道是 Cloudflare R2 的固定名 `SleepSound-latest.apk`，发版时自动指向最新版，页面链接无需改动；版本化文件（`SleepSound-vX.Y.Z-paid.apk`）保留用于存档与回滚。gh-proxy 是第三方公益节点，仅作备用。当前版本为 `v0.23.4`。
+> 加速链接由第三方公益服务 gh-proxy 提供，节点失效时改用 GitHub 直连或官网。链接中的版本号随发版更新，当前为 `v0.23.5`。
 
 > APK 约 320 MB，因为 220 条音源是原始码率打进包里的（AAC 96 kbps 立体声 44.1 kHz），没有为了体积降质。建议 Wi-Fi 下载。
-
-> **注意**：上方「下载」表格里的 APK 是**国内版**（支付宝购买、激活码解锁）。海外用户请使用上表的 Google Play，两个版本不能互相替代。
-
-## 海外
-
-| 渠道 | 链接 | 说明 |
-|---|---|---|
-| **Google Play** | [SleepSound: White Noise & Rain](https://play.google.com/store/apps/details?id=com.dong.sleepsound) | 海外用户推荐，自动更新 |
-| **英文站** | [trysleepsound.com](https://trysleepsound.com) | 220 条录音清单、15 个声景域、5 篇指南 |
-| **下载导航页** | [fyworld.github.io/sleepsound/download](https://fyworld.github.io/sleepsound/download/) | 中英双语，两个渠道集中在一页 |
 
 ## 截图
 
@@ -52,7 +39,7 @@ Android 原生的环境音与声景应用。**220 条音源、15 个声景域、
 - **场景**：6 个内置场景 + 自定义场景（混音组合 + 顺序播放 + 时长 + 淡入淡出），支持随机组合随时长生成
 - **定时与渐弱**：定时关闭、淡化淡入、渐弱收尾，睡着后自然停止
 - **后台播放**：通知栏 / 锁屏控制，息屏不断
-- **20 种语言选项**（中文含简繁，19 种语言）：含阿拉伯语 RTL 布局
+- **18 种语言**：含阿拉伯语、希伯来语等 RTL 布局
 - **完全离线**：播放不依赖网络，地铁、飞机、断网都不影响
 
 ## 版本与价格
