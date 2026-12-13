@@ -21,7 +21,7 @@ Android 原生的环境音与声景应用。**220 条音源、15 个声景域、
 | GitHub | [releases/latest](https://github.com/fyworld/sleepsound/releases/latest) | 官方地址，国内速度看线路 |
 | 官网 | [sleepsound.cn](https://sleepsound.cn) | 网页版下载入口 |
 
-> CDN 地址不带版本号，永远指向最新版；需要存档版可用 `SleepSound-v0.23.5-paid.apk` 这样的版本化文件名（当前版本 `v0.23.5`）。
+> CDN 与 GitHub 上的资产都固定叫 `SleepSound-latest.apk`，永远指向最新版，所以链接不随发版变化。需要存档版时用版本化文件名（R2 上保留 `SleepSound-v0.23.6-paid.apk` 这类对象，当前版本 `v0.23.6`）。
 
 > APK 约 320 MB，因为 220 条音源是原始码率打进包里的（AAC 96 kbps 立体声 44.1 kHz），没有为了体积降质。建议 Wi-Fi 下载。
 
